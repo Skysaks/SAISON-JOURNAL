@@ -19,6 +19,8 @@ Hors périmètre : la plateforme d'hébergement elle-même, et les failles de d�
 
 ## Ce qui est déjà en place
 
+- **Politique de sécurité (CSP) sur la version publiée** : la page ne peut ni charger ni envoyer quoi que ce soit ;
+  même en cas d'injection, aucune donnée locale ne partirait vers un serveur.
 - Aucune requête réseau, polices comprises : tout est embarqué ; le build échoue si une ressource externe
   réapparaît.
 - Les données importées sont traitées comme non fiables : textes échappés, liens limités à `http(s)`,
