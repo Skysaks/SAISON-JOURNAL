@@ -166,7 +166,7 @@ function headerHtml() {
       <span class="lvl-badge">${lv.L}</span>
       <span class="lvl-main"><span class="lvl-title">${esc(lv.title)}</span><span class="xpbar" role="progressbar" aria-label="Vers le niveau ${lv.L + 1}" aria-valuemin="0" aria-valuemax="${lv.need}" aria-valuenow="${lv.into}"><i style="width:${pct.toFixed(1)}%"></i></span><span class="lvl-sub">${fmt(lv.hi - ctx.careerXp)} XP avant niveau ${lv.L + 1}</span></span>
     </div>
-    <div class="hform" aria-label="Forme : ${f.list.map(m => RES[m.t].l).join(', ') || 'aucun match'}">${formDots(f.list)}<span class="hform-t">${f.list.length ? `${f.pts} pts / ${f.max}` : 'Forme'}</span></div>
+    <div class="hform" role="img" aria-label="Forme : ${f.list.map(m => RES[m.t].l).join(', ') || 'aucun match'}">${formDots(f.list)}<span class="hform-t">${f.list.length ? `${f.pts} pts / ${f.max}` : 'Forme'}</span></div>
     ${rec ? `<div class="hrec"><b>${rec.pts}</b><span>pts · ${rec.J} ${rl('J')}</span></div>` : ''}
     <div class="hdr-act">
       ${ui.tab !== 'match' || ui.day !== ctx.today ? `<button type="button" class="btn btn-sm btn-primary hdr-match" data-a="go" data-tab="match" data-today="1"><span class="hide-phone">Match du jour</span><span class="show-phone">Match</span></button>` : ''}
